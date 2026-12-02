@@ -2,11 +2,17 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**10** solved · 0 problems · 1 labs · 3 math · 6 intuition
+**11** solved · 1 problems · 1 labs · 3 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
 [**Browse the interactive portfolio**](https://DDI-droid.github.io/deep-ml/) to replay this filling in over time.
+
+## Problems
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Dot Product Calculator](https://www.deep-ml.com/problems/83) | easy | 2026-12-02 | [solution](problems/0083-dot-product-calculator) |
 
 ## Labs
 
